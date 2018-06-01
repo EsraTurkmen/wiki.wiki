@@ -1,1 +1,1 @@
-what is footer
+if you want a note then you should write it here:)
